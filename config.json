@@ -2,7 +2,7 @@
   "sites": [
     {
       "key": "zip0",
-      "name": "ZIP0影视[秒播]",
+      "name": "ZIP0影视[直链秒播]",
       "type": 3,
       "api": "https://ghproxy.net/https://raw.githubusercontent.com/Zang2002128/tvbox-sources/main/py/zip0.py",
       "searchable": 1,
@@ -10,15 +10,24 @@
       "filterable": 0
     },
     {
-      "key": "v6080",
-      "name": "6080新视觉",
+      "key": "ddys",
+      "name": "低端影视[需解析]",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/Zang2002128/tvbox-sources/main/py/v6080.py",
+      "api": "https://ghproxy.net/https://raw.githubusercontent.com/Zang2002128/tvbox-sources/main/py/ddys.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     }
   ],
   "lives": [],
-  "parses": []
+  "parses": [
+    {
+      "name": "解析A",
+      "type": 1,
+      "url": "https://jx.xmflv.com/?url=",
+      "ext": {
+        "flag": ["qq", "qiyi", "youku", "mgtv", "bilibili"]
+      }
+    }
+  ]
 }
